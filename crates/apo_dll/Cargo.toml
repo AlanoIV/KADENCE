@@ -1,0 +1,22 @@
+[package]
+name = "apo_dll"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "free_soundpad_apo"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+shared_ring = { path = "../shared_ring" }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Media_Audio",
+    "Win32_Media_Audio_Apo",
+    "Win32_System_Com",
+    "Win32_System_LibraryLoader",
+] }
+windows-core = "0.62"

@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/shared_ring",
+    "crates/apo_dll",
+    "crates/apo_installer",
+    "crates/app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"

@@ -1,0 +1,17 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Built binaries & local distribution output (published via GitHub Releases instead)
+/dist/
+*.exe
+*.dll
+*.zip
+
+# Logs, runtime state & OS files
+*.log
+*.shm
+library.json
+.DS_Store
+Thumbs.db
