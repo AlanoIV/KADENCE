@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="KADENCE - Precision Soundboard and Audio Studio for Windows">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#7D95C4" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#7D95C4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0C0F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7D95C4" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7D95C4" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#7D95C4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7D95C4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4A962" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#D4A962" stop-opacity="0.40"/>
+      <stop offset="70%" stop-color="#D4A962" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#D4A962" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6E8EE" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#E6E8EE" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#E6E8EE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E6E8EE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian Frame -->
+  <rect width="1200" height="340" rx="20" fill="#0B0C0F"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="19.5" fill="none" stroke="#232834" stroke-width="1.5"/>
+  <ellipse cx="600" cy="170" rx="460" ry="180" fill="url(#glow)"/>
+
+  <!-- Flowing Harmonic Wave Ribbons -->
+  <path d="M 40 175 C 220 95, 360 250, 560 165 C 760 80, 920 245, 1160 165" fill="none" stroke="url(#wave1)" stroke-width="2"/>
+  <path d="M 60 185 C 260 255, 420 110, 620 185 C 820 260, 980 115, 1140 180" fill="none" stroke="url(#wave2)" stroke-width="1.6"/>
+  <path d="M 80 165 C 290 120, 450 220, 650 155 C 850 95, 1000 220, 1120 165" fill="none" stroke="url(#wave3)" stroke-width="1.2"/>
+
+  <!-- 5-Bar KADENCE Emblem -->
+  <g transform="translate(568, 52)">
+    <rect x="0"  y="15" width="6" height="22" rx="3" fill="#E6E8EE"/>
+    <rect x="14" y="7"  width="6" height="38" rx="3" fill="#E6E8EE"/>
+    <rect x="28" y="0"  width="6" height="52" rx="3" fill="#D4A962"/>
+    <rect x="42" y="10" width="6" height="32" rx="3" fill="#E6E8EE"/>
+    <rect x="56" y="18" width="6" height="16" rx="3" fill="#E6E8EE"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <text x="600" y="160" text-anchor="middle" fill="#ECEEF2" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="54" font-weight="700" letter-spacing="10">KADENCE</text>
+  <text x="600" y="196" text-anchor="middle" fill="#A9B1C1" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="18" font-weight="400" letter-spacing="0.4">Precision Soundboard &amp; Audio Studio for Windows  ·  100% Pure Rust  ·  Free Forever</text>
+  <text x="600" y="224" text-anchor="middle" fill="#6D7586" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="14">Direct Windows Capture APO mic injection · Zero virtual cables · Single-file portable app</text>
+
+  <!-- Feature Pills -->
+  <g font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12.5" font-weight="500">
+    <rect x="206" y="256" width="184" height="32" rx="16" fill="#14171E" stroke="#232834"/>
+    <circle cx="224" cy="272" r="4" fill="#58B88A"/>
+    <text x="236" y="276" fill="#ECEEF2">Windows Capture APO</text>
+
+    <rect x="406" y="256" width="166" height="32" rx="16" fill="#14171E" stroke="#232834"/>
+    <circle cx="424" cy="272" r="4" fill="#D4A962"/>
+    <text x="436" y="276" fill="#ECEEF2">Hi-Fi 48kHz 32-bit</text>
+
+    <rect x="588" y="256" width="182" height="32" rx="16" fill="#14171E" stroke="#232834"/>
+    <circle cx="606" cy="272" r="4" fill="#7D95C4"/>
+    <text x="618" y="276" fill="#ECEEF2">Built-in Audio Studio</text>
+
+    <rect x="786" y="256" width="208" height="32" rx="16" fill="#14171E" stroke="#232834"/>
+    <circle cx="804" cy="272" r="4" fill="#E6E8EE"/>
+    <text x="816" y="276" fill="#ECEEF2">Single Portable .exe (~8 MB)</text>
+  </g>
+</svg>

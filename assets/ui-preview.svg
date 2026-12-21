@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="KADENCE Dark Minimal UI and Built-in Audio Studio Preview">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1200" height="660" rx="20" fill="#08090C"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="658.5" rx="19.5" fill="none" stroke="#1C202B" stroke-width="1.5"/>
+
+  <!-- Main KADENCE App Window -->
+  <g transform="translate(36, 32)" filter="url(#shadow)">
+    <rect width="820" height="588" rx="14" fill="#0B0C0F" stroke="#232834" stroke-width="1.2"/>
+
+    <!-- Window Titlebar -->
+    <rect width="820" height="34" rx="14" fill="#0F1116"/>
+    <rect y="20" width="820" height="14" fill="#0F1116"/>
+    <line x1="0" y1="34" x2="820" y2="34" stroke="#232834" stroke-width="1"/>
+    <circle cx="18" cy="17" r="4.5" fill="#2B3140"/>
+    <circle cx="34" cy="17" r="4.5" fill="#2B3140"/>
+    <circle cx="50" cy="17" r="4.5" fill="#2B3140"/>
+    <text x="410" y="21" text-anchor="middle" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2">KADENCE</text>
+
+    <!-- Sidebar -->
+    <rect x="0" y="34" width="196" height="456" fill="#0F1116"/>
+    <line x1="196" y1="34" x2="196" y2="490" stroke="#232834" stroke-width="1"/>
+
+    <text x="18" y="66" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="17" font-weight="700" letter-spacing="2">KADENCE</text>
+    <text x="116" y="66" fill="#D4A962" font-family="'Segoe UI', Inter, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">STUDIO</text>
+
+    <!-- Live APO Status -->
+    <rect x="16" y="80" width="164" height="28" rx="7" fill="#14171E" stroke="#263B32"/>
+    <circle cx="30" cy="94" r="4" fill="#58B88A"/>
+    <text x="42" y="98" fill="#58B88A" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600">APO Live on Mic</text>
+
+    <!-- Categories -->
+    <text x="18" y="134" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="1">LIBRARY</text>
+    <rect x="14" y="144" width="168" height="30" rx="7" fill="#1B1F28"/>
+    <text x="28" y="163" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="600">All Sounds</text>
+    <text x="168" y="163" text-anchor="end" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="11">24</text>
+
+    <text x="28" y="195" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="12">★  Favorites</text>
+    <text x="168" y="195" text-anchor="end" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="11">6</text>
+
+    <text x="18" y="232" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="1">CATEGORIES</text>
+    <text x="28" y="256" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="12">General</text>
+    <text x="28" y="284" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Memes</text>
+    <text x="28" y="312" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Music</text>
+    <text x="28" y="340" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Games</text>
+
+    <!-- Bottom Sidebar Buttons -->
+    <rect x="16" y="408" width="164" height="30" rx="7" fill="#14171E" stroke="#232834"/>
+    <text x="98" y="427" text-anchor="middle" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5">Mic &amp; Hotkey Settings</text>
+    <rect x="16" y="446" width="164" height="30" rx="7" fill="#14171E" stroke="#232834"/>
+    <text x="98" y="465" text-anchor="middle" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5">Discord Setup Guide</text>
+
+    <!-- Main Stage Top Bar -->
+    <text x="218" y="68" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="600">All Sounds</text>
+    <rect x="218" y="84" width="380" height="32" rx="8" fill="#14171E" stroke="#232834"/>
+    <text x="234" y="104" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Search sounds, categories, or hotkeys...</text>
+    <rect x="610" y="84" width="108" height="32" rx="8" fill="#E6E8EE"/>
+    <text x="664" y="104" text-anchor="middle" fill="#0B0C0F" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="600">+ Add Audio</text>
+    <rect x="726" y="84" width="76" height="32" rx="8" fill="#14171E" stroke="#232834"/>
+    <text x="764" y="104" text-anchor="middle" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Shuffle</text>
+
+    <!-- Sound List Rows -->
+    <g font-family="'Segoe UI', Inter, sans-serif">
+      <!-- Row 1 (Playing) -->
+      <rect x="218" y="132" width="584" height="50" rx="9" fill="#14171E" stroke="#7D95C4" stroke-width="1.2"/>
+      <rect x="218" y="142" width="3" height="30" rx="1.5" fill="#7D95C4"/>
+      <circle cx="242" cy="157" r="12" fill="#7D95C4"/>
+      <polygon points="239,152 247,157 239,162" fill="#0B0C0F"/>
+      <text x="266" y="154" fill="#ECEEF2" font-size="13" font-weight="600">Victory Fanfare (Hi-Fi)</text>
+      <text x="266" y="170" fill="#7D95C4" font-size="10.5">Playing · Games · 00:08</text>
+      <text x="580" y="161" fill="#D4A962" font-size="14">★</text>
+      <rect x="604" y="145" width="72" height="24" rx="6" fill="#1B1F28" stroke="#232834"/>
+      <text x="640" y="161" text-anchor="middle" fill="#ECEEF2" font-size="11">Ctrl + 1</text>
+      <rect x="684" y="145" width="60" height="24" rx="6" fill="#1B1F28" stroke="#D4A962" stroke-opacity="0.6"/>
+      <text x="714" y="161" text-anchor="middle" fill="#D4A962" font-size="11">Studio</text>
+      <text x="772" y="161" fill="#6D7586" font-size="13">×</text>
+
+      <!-- Row 2 -->
+      <rect x="218" y="192" width="584" height="50" rx="9" fill="#111319" stroke="#1E222D"/>
+      <circle cx="242" cy="217" r="12" fill="#1B1F28"/>
+      <polygon points="239,212 247,217 239,222" fill="#A9B1C1"/>
+      <text x="266" y="214" fill="#ECEEF2" font-size="13">Vine Boom</text>
+      <text x="266" y="230" fill="#6D7586" font-size="10.5">Memes · 00:02 · 1.0x</text>
+      <text x="580" y="221" fill="#D4A962" font-size="14">★</text>
+      <rect x="604" y="205" width="72" height="24" rx="6" fill="#1B1F28" stroke="#232834"/>
+      <text x="640" y="221" text-anchor="middle" fill="#A9B1C1" font-size="11">F1</text>
+      <rect x="684" y="205" width="60" height="24" rx="6" fill="#1B1F28" stroke="#232834"/>
+      <text x="714" y="221" text-anchor="middle" fill="#A9B1C1" font-size="11">Studio</text>
+      <text x="772" y="221" fill="#6D7586" font-size="13">×</text>
+
+      <!-- Row 3 -->
+      <rect x="218" y="252" width="584" height="50" rx="9" fill="#111319" stroke="#1E222D"/>
+      <circle cx="242" cy="277" r="12" fill="#1B1F28"/>
+      <polygon points="239,272 247,277 239,282" fill="#A9B1C1"/>
+      <text x="266" y="274" fill="#ECEEF2" font-size="13">Lo-Fi Chill Intro</text>
+      <text x="266" y="290" fill="#6D7586" font-size="10.5">Music · 00:34 · Fade 0.5s</text>
+      <text x="580" y="281" fill="#3A4152" font-size="14">☆</text>
+      <rect x="604" y="265" width="72" height="24" rx="6" fill="#1B1F28" stroke="#232834"/>
+      <text x="640" y="281" text-anchor="middle" fill="#A9B1C1" font-size="11">F2</text>
+      <rect x="684" y="265" width="60" height="24" rx="6" fill="#1B1F28" stroke="#232834"/>
+      <text x="714" y="281" text-anchor="middle" fill="#A9B1C1" font-size="11">Studio</text>
+      <text x="772" y="281" fill="#6D7586" font-size="13">×</text>
+
+      <!-- Row 4 -->
+      <rect x="218" y="312" width="584" height="50" rx="9" fill="#111319" stroke="#1E222D"/>
+      <circle cx="242" cy="337" r="12" fill="#1B1F28"/>
+      <polygon points="239,332 247,337 239,342" fill="#A9B1C1"/>
+      <text x="266" y="334" fill="#ECEEF2" font-size="13">Dramatic Plot Twist</text>
+      <text x="266" y="350" fill="#6D7586" font-size="10.5">Memes · 00:05 · Trimmed</text>
+      <text x="580" y="341" fill="#3A4152" font-size="14">☆</text>
+      <rect x="604" y="325" width="72" height="24" rx="6" fill="#1B1F28" stroke="#232834"/>
+      <text x="640" y="341" text-anchor="middle" fill="#6D7586" font-size="11">+ Key</text>
+      <rect x="684" y="325" width="60" height="24" rx="6" fill="#1B1F28" stroke="#232834"/>
+      <text x="714" y="341" text-anchor="middle" fill="#A9B1C1" font-size="11">Studio</text>
+      <text x="772" y="341" fill="#6D7586" font-size="13">×</text>
+
+      <!-- Row 5 -->
+      <rect x="218" y="372" width="584" height="50" rx="9" fill="#111319" stroke="#1E222D"/>
+      <circle cx="242" cy="397" r="12" fill="#1B1F28"/>
+      <polygon points="239,392 247,397 239,402" fill="#A9B1C1"/>
+      <text x="266" y="394" fill="#ECEEF2" font-size="13">Crowd Applause</text>
+      <text x="266" y="410" fill="#6D7586" font-size="10.5">General · 00:06</text>
+      <text x="580" y="401" fill="#D4A962" font-size="14">★</text>
+      <rect x="604" y="385" width="72" height="24" rx="6" fill="#1B1F28" stroke="#232834"/>
+      <text x="640" y="401" text-anchor="middle" fill="#A9B1C1" font-size="11">F3</text>
+      <rect x="684" y="385" width="60" height="24" rx="6" fill="#1B1F28" stroke="#232834"/>
+      <text x="714" y="401" text-anchor="middle" fill="#A9B1C1" font-size="11">Studio</text>
+      <text x="772" y="401" fill="#6D7586" font-size="13">×</text>
+    </g>
+
+    <!-- Bottom Now Playing & Dual Mixer Bar -->
+    <rect x="0" y="490" width="820" height="98" rx="14" fill="#0F1116"/>
+    <rect x="0" y="490" width="820" height="16" fill="#0F1116"/>
+    <line x1="0" y1="490" x2="820" y2="490" stroke="#232834" stroke-width="1"/>
+    <!-- Seek Progress Bar -->
+    <rect x="0" y="490" width="820" height="3" fill="#1B1F28"/>
+    <rect x="0" y="490" width="380" height="3" fill="#7D95C4"/>
+
+    <text x="20" y="520" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="600">Victory Fanfare (Hi-Fi)</text>
+    <text x="20" y="538" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="11">00:04 / 00:08  ·  Hi-Fi Pure File ON</text>
+
+    <!-- Transport Controls -->
+    <rect x="260" y="512" width="32" height="32" rx="8" fill="#E6E8EE"/>
+    <rect x="271" y="521" width="3.5" height="14" rx="1" fill="#0B0C0F"/>
+    <rect x="277.5" y="521" width="3.5" height="14" rx="1" fill="#0B0C0F"/>
+    <rect x="300" y="512" width="32" height="32" rx="8" fill="#1B1F28" stroke="#232834"/>
+    <rect x="311" y="523" width="10" height="10" rx="1.5" fill="#A9B1C1"/>
+    <rect x="340" y="512" width="54" height="32" rx="8" fill="#1B1F28" stroke="#232834"/>
+    <text x="367" y="532" text-anchor="middle" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="11">Loop</text>
+    <rect x="402" y="512" width="66" height="32" rx="8" fill="#1B1F28" stroke="#7D95C4"/>
+    <text x="435" y="532" text-anchor="middle" fill="#7D95C4" font-family="'Segoe UI', Inter, sans-serif" font-size="11">Overlap</text>
+
+    <!-- Dual Sliders (Mic vs Monitor) -->
+    <text x="506" y="522" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="11">Mic</text>
+    <rect x="540" y="516" width="110" height="5" rx="2.5" fill="#1B1F28"/>
+    <rect x="540" y="516" width="94" height="5" rx="2.5" fill="#58B88A"/>
+    <circle cx="634" cy="518.5" r="5.5" fill="#ECEEF2"/>
+    <text x="660" y="522" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="11">90%</text>
+
+    <text x="506" y="544" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="11">Self</text>
+    <rect x="540" y="538" width="110" height="5" rx="2.5" fill="#1B1F28"/>
+    <rect x="540" y="538" width="52" height="5" rx="2.5" fill="#7D95C4"/>
+    <circle cx="592" cy="540.5" r="5.5" fill="#ECEEF2"/>
+    <text x="660" y="544" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="11">45%</text>
+
+    <!-- Hi-Fi Checkbox -->
+    <rect x="706" y="518" width="14" height="14" rx="3.5" fill="#58B88A"/>
+    <text x="726" y="529" fill="#58B88A" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600">Hi-Fi Pure</text>
+  </g>
+
+  <!-- Floating Built-in KADENCE Audio Studio Card -->
+  <g transform="translate(730, 148)" filter="url(#shadow)">
+    <rect width="434" height="390" rx="16" fill="#14171E" stroke="#D4A962" stroke-opacity="0.55" stroke-width="1.4"/>
+    <text x="24" y="34" fill="#D4A962" font-family="'Segoe UI', Inter, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.6">KADENCE AUDIO STUDIO</text>
+    <text x="24" y="60" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="17" font-weight="600">Victory Fanfare (Hi-Fi)</text>
+    <text x="24" y="78" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5">Drag gold handles to trim · Non-destructive + WAV Export</text>
+
+    <!-- Waveform Box -->
+    <rect x="24" y="96" width="386" height="112" rx="10" fill="#0B0C0F" stroke="#232834"/>
+    <!-- Trimmed Dim Regions -->
+    <rect x="25" y="97" width="54" height="110" rx="9" fill="#000000" fill-opacity="0.45"/>
+    <rect x="348" y="97" width="61" height="110" rx="9" fill="#000000" fill-opacity="0.45"/>
+    <!-- Active Region Highlight -->
+    <rect x="79" y="97" width="269" height="110" fill="#7D95C4" fill-opacity="0.08"/>
+
+    <!-- Waveform Bars -->
+    <g fill="#7D95C4">
+      <rect x="34" y="144" width="4" height="16" rx="2" opacity="0.35"/>
+      <rect x="44" y="138" width="4" height="28" rx="2" opacity="0.35"/>
+      <rect x="54" y="141" width="4" height="22" rx="2" opacity="0.35"/>
+      <rect x="64" y="136" width="4" height="32" rx="2" opacity="0.35"/>
+      <rect x="86" y="128" width="4" height="48" rx="2"/>
+      <rect x="96" y="118" width="4" height="68" rx="2"/>
+      <rect x="106" y="124" width="4" height="56" rx="2"/>
+      <rect x="116" y="112" width="4" height="80" rx="2"/>
+      <rect x="126" y="120" width="4" height="64" rx="2"/>
+      <rect x="136" y="108" width="4" height="88" rx="2"/>
+      <rect x="146" y="116" width="4" height="72" rx="2"/>
+      <rect x="156" y="126" width="4" height="52" rx="2"/>
+      <rect x="166" y="114" width="4" height="76" rx="2"/>
+      <rect x="176" y="122" width="4" height="60" rx="2"/>
+      <rect x="186" y="110" width="4" height="84" rx="2"/>
+      <rect x="196" y="118" width="4" height="68" rx="2"/>
+      <rect x="206" y="128" width="4" height="48" rx="2"/>
+      <rect x="216" y="115" width="4" height="74" rx="2"/>
+      <rect x="226" y="108" width="4" height="88" rx="2"/>
+      <rect x="236" y="120" width="4" height="64" rx="2"/>
+      <rect x="246" y="126" width="4" height="52" rx="2"/>
+      <rect x="256" y="116" width="4" height="72" rx="2"/>
+      <rect x="266" y="122" width="4" height="60" rx="2"/>
+      <rect x="276" y="114" width="4" height="76" rx="2"/>
+      <rect x="286" y="124" width="4" height="56" rx="2"/>
+      <rect x="296" y="130" width="4" height="44" rx="2"/>
+      <rect x="306" y="120" width="4" height="64" rx="2"/>
+      <rect x="316" y="128" width="4" height="48" rx="2"/>
+      <rect x="326" y="134" width="4" height="36" rx="2"/>
+      <rect x="336" y="138" width="4" height="28" rx="2"/>
+      <rect x="356" y="142" width="4" height="20" rx="2" opacity="0.35"/>
+      <rect x="366" y="145" width="4" height="14" rx="2" opacity="0.35"/>
+      <rect x="376" y="146" width="4" height="12" rx="2" opacity="0.35"/>
+      <rect x="386" y="147" width="4" height="10" rx="2" opacity="0.35"/>
+    </g>
+
+    <!-- Gold Trim Handles + Playhead -->
+    <line x1="79" y1="96" x2="79" y2="208" stroke="#D4A962" stroke-width="2.2"/>
+    <rect x="74" y="96" width="10" height="14" rx="3" fill="#D4A962"/>
+    <line x1="348" y1="96" x2="348" y2="208" stroke="#D4A962" stroke-width="2.2"/>
+    <rect x="343" y="96" width="10" height="14" rx="3" fill="#D4A962"/>
+    <line x1="202" y1="96" x2="202" y2="208" stroke="#E6E8EE" stroke-width="1.6"/>
+
+    <!-- Studio Sliders -->
+    <g font-family="'Segoe UI', Inter, sans-serif" font-size="11.5">
+      <text x="24" y="238" fill="#A9B1C1">Fade In</text>
+      <rect x="108" y="232" width="236" height="5" rx="2.5" fill="#1B1F28"/>
+      <rect x="108" y="232" width="48" height="5" rx="2.5" fill="#D4A962"/>
+      <text x="410" y="238" text-anchor="end" fill="#ECEEF2">0.30s</text>
+
+      <text x="24" y="268" fill="#A9B1C1">Fade Out</text>
+      <rect x="108" y="262" width="236" height="5" rx="2.5" fill="#1B1F28"/>
+      <rect x="108" y="262" width="72" height="5" rx="2.5" fill="#D4A962"/>
+      <text x="410" y="268" text-anchor="end" fill="#ECEEF2">0.50s</text>
+
+      <text x="24" y="298" fill="#A9B1C1">Speed / Pitch</text>
+      <rect x="108" y="292" width="236" height="5" rx="2.5" fill="#1B1F28"/>
+      <rect x="108" y="292" width="118" height="5" rx="2.5" fill="#7D95C4"/>
+      <text x="410" y="298" text-anchor="end" fill="#ECEEF2">1.00x</text>
+    </g>
+
+    <!-- Studio Actions -->
+    <rect x="24" y="330" width="124" height="36" rx="9" fill="#1B1F28" stroke="#232834"/>
+    <text x="86" y="352" text-anchor="middle" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">▶  Preview</text>
+    <rect x="160" y="330" width="250" height="36" rx="9" fill="#E6E8EE"/>
+    <text x="285" y="352" text-anchor="middle" fill="#0B0C0F" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600">Export Edited WAV</text>
+  </g>
+</svg>

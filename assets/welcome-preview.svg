@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="KADENCE 3-Step Official Onboarding Flow">
+  <rect width="1200" height="220" rx="18" fill="#0B0C0F"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="17.5" fill="none" stroke="#232834" stroke-width="1.5"/>
+
+  <!-- Step 1 -->
+  <g transform="translate(32, 28)">
+    <rect width="352" height="164" rx="14" fill="#14171E" stroke="#232834"/>
+    <text x="22" y="34" fill="#D4A962" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 01  ·  WELCOME</text>
+    <text x="22" y="66" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="600">Open Single File</text>
+    <text x="22" y="92" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">Launch portable KADENCE.exe</text>
+    <text x="22" y="112" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="12">No installer wizard, no virtual cable</text>
+    <rect x="22" y="128" width="118" height="22" rx="11" fill="#1B1F28"/>
+    <text x="81" y="143" text-anchor="middle" fill="#E6E8EE" font-family="'Segoe UI', Inter, sans-serif" font-size="11">60fps Animated UI</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <text x="404" y="116" text-anchor="middle" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="20">→</text>
+
+  <!-- Step 2 -->
+  <g transform="translate(424, 28)">
+    <rect width="352" height="164" rx="14" fill="#14171E" stroke="#232834"/>
+    <text x="22" y="34" fill="#7D95C4" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 02  ·  PERSONALIZE</text>
+    <text x="22" y="66" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="600">Language &amp; Region</text>
+    <text x="22" y="92" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">Instant Thai / English switching</text>
+    <text x="22" y="112" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Embedded Mitr typography included</text>
+    <rect x="22" y="128" width="66" height="22" rx="11" fill="#E6E8EE"/>
+    <text x="55" y="143" text-anchor="middle" fill="#0B0C0F" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600">English</text>
+    <rect x="96" y="128" width="76" height="22" rx="11" fill="#1B1F28"/>
+    <text x="134" y="143" text-anchor="middle" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="11">ภาษาไทย</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <text x="796" y="116" text-anchor="middle" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="20">→</text>
+
+  <!-- Step 3 -->
+  <g transform="translate(816, 28)">
+    <rect width="352" height="164" rx="14" fill="#14171E" stroke="#58B88A" stroke-opacity="0.7"/>
+    <text x="22" y="34" fill="#58B88A" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 03  ·  1-CLICK SETUP</text>
+    <text x="22" y="66" fill="#ECEEF2" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="600">Attach to Microphone</text>
+    <text x="22" y="92" fill="#A9B1C1" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">Installs Capture APO &amp; verifies live</text>
+    <text x="22" y="112" fill="#6D7586" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Auto-backs up original mic settings</text>
+    <rect x="22" y="128" width="166" height="22" rx="11" fill="#58B88A" fill-opacity="0.18" stroke="#58B88A" stroke-opacity="0.5"/>
+    <text x="105" y="143" text-anchor="middle" fill="#58B88A" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600">✓ Installed &amp; Verified</text>
+  </g>
+</svg>
